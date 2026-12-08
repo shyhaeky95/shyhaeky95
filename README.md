@@ -6,6 +6,8 @@ I re-measure the crypto numbers everyone else copies, and report the gap upstrea
 
 I choose what to measure, decide what is published, and answer for the conclusions. I use AI agents to draft text and code and to run the checks.
 
+I publish on-chain research through BlockPinned — [blockpinned.com](https://blockpinned.com) · [@blockpinned](https://x.com/blockpinned).
+
 ## Public findings
 
 Some of these have reproductions, with the data and checks you can run yourself, in [onchain-findings](https://github.com/shyhaeky95/onchain-findings).
