@@ -39,6 +39,7 @@ Some of these have reproductions, with the data and checks you can run yourself,
 | [Livepeer · docs, treasury reward cut](https://github.com/livepeer/docs/issues/1025) | Three docs pages still show the treasury reward cut as 0% (paused); on-chain it has been 10% since LIP-123 took effect in round 4377 (2026-10-20) | Open |
 | [DefiLlama · Kaito Launchpad fees](https://github.com/DefiLlama/dimension-adapters/issues/11650) | The series had no entry for 2025-07-25, the adapter's start date; the two projects that started that day (6,992,393 USD raised) were missing, about $349,620 in fees under the adapter's 5% | History refilled |
 | [Lido · withdrawal time estimate](https://github.com/lidofinance/withdrawals-api/issues/374) | *Question, not a bug report:* the estimator counts every Lido validator with a withdrawable epoch, including 11,119 validators being consolidated (355,881 ETH) whose balance stays staked; leaving that balance out moves the estimate for two queued requests from 2026-12-20 and 2026-12-25 to 2027-01-01 and 2027-01-08 | Open |
+| [DefiLlama · Hyperliquid revenue, review on #11695](https://github.com/DefiLlama/dimension-adapters/pull/11695#issuecomment-7758360167) | Perps and Spot holders revenue had been refilled, but HLP fees had not. After the first HLP rerun, Perps + Spot holders revenue still ran 1.5–6.0% below 99 × HLP fees (weekly medians, 2026-01-12 to 2026-03-22) | History refilled twice; the early-2026 gap closed after the second rerun |
 
 ## Public statements checked
 
